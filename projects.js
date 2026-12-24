@@ -5,7 +5,7 @@ const KARYA = [
     deskripsi: "Aplikasi web pengelola inventaris kantor yang mendata barang secara terindeks, dilengkapi ringkasan kondisi, peminjaman, stock opname, dan laporan.",
     peran: "Pengembang web",
     gambar: "assets/inventrack.webp",
-    tautan: ""
+    tautan: "https://inventrack.page.gd/login"
   },
   {
     judul: "Simakel",
@@ -26,6 +26,6 @@ const KARYA = [
     deskripsi: "Seminar dengan sekitar 200 peserta. Saya terlibat dalam kehumasan dan menangani teknis acara.",
     peran: "HPD dan technical operator",
     gambar: "assets/resonate.webp",
-    tautan: ""
+    tautan: "https://www.instagram.com/resonate.2026/"
   }
 ];
